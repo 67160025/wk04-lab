@@ -41,29 +41,64 @@
       </div>
     </nav>
     <!-- Create-blog Form -->
-    <div class="card-body p-4">
-      <div id="blogCreateForm" novalidate>
-        <div class="mb-3">
-          <label for="blogName" class="form-label">ชื่อเรื่องบทความ</label>
-          <input
-            type="text"
-            class="form-control"
-            id="blogName"
-            name="blogname"
-            required
-          />
-          <div class="invalid-feedback">กรุณากรอกชื่อเรื่องบทความ</div>
-        </div>
-        <div class="mb-3">
-          <label for="writerName" class="form-label">ชื่อผู้เขียน</label>
-          <input
-            type="text"
-            class="form-control"
-            id="writerName"
-            name="writerName"
-            required
-          />
-          <div class="invalid-feedback">กรุณากรอกชื่อผู้เขียน</div>
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+              <h3 class="card-title mb-0">เขียนบทความใหม่</h3>
+            </div>
+            <div class="card-body p-4">
+              <form id="createBlogForm" novalidate>
+                <div class="mb-3">
+                  <label for="blogName" class="form-label">ชื่อบทความ</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="blogName"
+                    name="blogName"
+                    required
+                  />
+                  <div class="invalid-feedback">กรุณากรอกชื่อบทความ</div>
+                </div>
+                <div class="mb-3">
+                  <label for="writerName" class="form-label">ชื่อผู้เขียน</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="writerName"
+                    name="writerName"
+                    required
+                  />
+                  <div class="invalid-feedback">กรุณากรอกชื่อผู้เขียน</div>
+                </div>
+                <div class="mb-3">
+                  <label for="class" class="form-label">หมวดหมู่หัวข้อ</label>
+                  <select class="form-select" id="class" name="class">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                    <option value="bootstrap">Bootstrap</option>
+                    <option value="design">Web Design</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <div class="invalid-feedback">กรุณาระบุหมวดหมู่</div>
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">เนื้อหาบทความ</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    rows="8"
+                    placeholder="เขียนเนื้อหาบทความของคุณที่นี่อย่างต่ำ 100 ตัวอักษร..."
+                    required
+                  ></textarea>
+                  <div class="invalid-feedback">กรุณากรอกเนื้อหาบทความ</div>
+                </div>
+              </form>
+            </div>
+          </div>
         </div>
       </div>
     </div>
