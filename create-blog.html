@@ -49,7 +49,7 @@
               <h3 class="card-title mb-0">เขียนบทความใหม่</h3>
             </div>
             <div class="card-body p-4">
-              <form id="createBlogForm" novalidate>
+              <form id="createBlogForm" action="index.html">
                 <div class="mb-3">
                   <label for="blogName" class="form-label">ชื่อบทความ</label>
                   <input
@@ -91,11 +91,41 @@
                     id="message"
                     name="message"
                     rows="8"
+                    minlength="100"
                     placeholder="เขียนเนื้อหาบทความของคุณที่นี่อย่างต่ำ 100 ตัวอักษร..."
                     required
                   ></textarea>
-                  <div class="invalid-feedback">กรุณากรอกเนื้อหาบทความ</div>
+                  <div class="invalid-feedback">
+                    กรุณากรอกเนื้อหาบทความให้ได้อย่างต่ำ 100 ตัวอักษร
+                  </div>
                 </div>
+                <div class="mb-3">
+                  <label for="picURL" class="form-label">แนบรูปประกอบ</label>
+                  <input
+                    type="url"
+                    class="form-control"
+                    id="blogImageUrl"
+                    name="imageUrl"
+                    placeholder="ตัวอย่าง: https://example.com/image.jpg"
+                  />
+                </div>
+                <div class="form-check mb-3">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="check1"
+                    name="agree"
+                    required
+                  />
+                  <label class="form-check-label" for="check1">
+                    ฉันยอมรับเงื่อนไขและข้อตกลง
+                  </label>
+                  <div class="invalid-feedback">
+                    กรุณากดยอมรับเงื่อนไขก่อนบันทึก
+                  </div>
+                </div>
+                <a href="index.html" class="btn btn-danger">Cancel</a>
+                <button href="index.html"  class="btn btn-primary">Submit</button>
               </form>
             </div>
           </div>
