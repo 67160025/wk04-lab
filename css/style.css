@@ -21,6 +21,7 @@ body {
 .bg-light {
   background-color: var(--light-color) !important;
 }
+.hero 
 /* Card Styling */
 .card {
   border: none;
